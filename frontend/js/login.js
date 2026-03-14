@@ -1,6 +1,9 @@
 function login(username, password){
 
-    // BUG: allows empty input
+    // Validate non-empty inputs
+    if(!username.trim() || !password.trim()) {
+        return "Login failed";
+    }
 
     if(username === "admin" && password === "admin123"){
         return "Login success";
